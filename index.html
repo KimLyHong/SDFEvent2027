@@ -64,6 +64,19 @@ nav.tabs .count{display:inline-block;min-width:18px;padding:0 5px;margin-left:4p
 .facts b{display:block;font:700 26px/1.1 var(--f-display);font-variant-numeric:tabular-nums}
 .facts span{font-size:12.5px;color:var(--muted)}
 
+/* Key objectives */
+.objectives{background:#006eb4;width:100vw;margin-left:50%;transform:translateX(-50%);padding:44px 16px 48px;margin-block:4px 32px}
+.objectives-inner{max-width:1120px;margin-inline:auto}
+.objectives .eyebrow{color:rgba(255,255,255,.62)}
+.objectives h2{font-family:var(--f-display);color:#fff;font-size:clamp(22px,3vw,28px);font-weight:800;margin:8px 0 30px;letter-spacing:-.01em}
+.obj-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:30px}
+.obj-card{display:flex;flex-direction:column;gap:14px}
+.obj-head{display:flex;gap:10px;align-items:flex-start}
+.obj-bar{width:3px;flex:none;background:var(--gold);border-radius:2px;align-self:stretch}
+.obj-head h3{color:#fff;font-size:15px;font-weight:700;line-height:1.3;margin:0}
+.obj-icon{width:48px;height:48px;flex:none}
+.obj-card p{margin:0;color:rgba(255,255,255,.72);font-size:13px;line-height:1.6}
+
 /* Year ribbon */
 .ribbon{display:grid;grid-template-columns:repeat(12,1fr);gap:6px;margin-block:4px 32px}
 .ribbon button{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:6px;padding:10px 8px 12px;border-radius:8px;background:var(--surface);border:1px solid var(--line);min-width:0;transition:transform .15s,border-color .15s}
@@ -208,13 +221,36 @@ td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
 .switch input:checked+span::after{transform:translateX(16px)}
 .switch input:focus-visible+span{outline:2px solid var(--blue);outline-offset:2px}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-size:14px;z-index:80;box-shadow:var(--shadow);max-width:calc(100% - 32px)}
-footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* Site footer */
+.site-footer{margin-top:48px;background:#0667B8;color:#fff}
+.site-footer .wrap{padding-block:52px 24px}
+.footer-top{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:32px 24px}
+.footer-brand{display:flex;flex-direction:column;gap:18px;padding-right:16px}
+.footer-logo{width:96px;height:96px;border-radius:50%;overflow:hidden;flex:none;background:#fff}
+.footer-logo img{width:100%;height:100%;object-fit:cover;object-position:left center;display:block}
+.footer-tagline{font-size:14px;line-height:1.55;color:rgba(255,255,255,.92);max-width:34ch;margin:0}
+.footer-contact{display:flex;flex-wrap:wrap;gap:10px 24px;font-size:13.5px}
+.footer-contact a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:8px;font-weight:600}
+.footer-contact a:hover{text-decoration:underline}
+.footer-contact svg{flex:none;opacity:.9}
+.footer-col h3{font-family:var(--f-display);font-size:18px;font-weight:700;margin:0 0 18px;color:#fff}
+.footer-col ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.footer-col a{color:rgba(255,255,255,.95);text-decoration:none;font-size:13.5px;font-weight:600;display:flex;align-items:center;gap:9px}
+.footer-col a:hover{text-decoration:underline}
+.footer-col a svg{flex:none;opacity:.85}
+.footer-social{display:flex;gap:10px}
+.footer-social a{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;color:#fff;flex:none}
+.footer-social a:hover{background:rgba(255,255,255,.3)}
+.footer-bottom{border-top:1px dashed rgba(255,255,255,.4);margin-top:40px;padding-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:12.5px;color:rgba(255,255,255,.9);font-weight:600}
 
 @media (max-width:860px){
   .hero{grid-template-columns:1fr;gap:20px;padding-block:28px 20px}
   .ribbon{grid-template-columns:repeat(6,1fr)}
   .kpis{grid-template-columns:repeat(2,1fr)}
   .editgrid{grid-template-columns:1fr 1fr}
+  .footer-top{grid-template-columns:1fr 1fr;gap:32px}
+  .footer-brand{grid-column:1/-1}
 }
 @media (max-width:520px){
   .grid{grid-template-columns:1fr}
@@ -225,6 +261,8 @@ footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:v
   nav.tabs button{padding:7px 10px;flex:1}
   .evpick label{grid-template-columns:auto 38px 1fr}
   .evpick .st{grid-column:3}
+  .footer-top{grid-template-columns:1fr}
+  .footer-bottom{flex-direction:column}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -267,6 +305,29 @@ document.documentElement.setAttribute("data-theme",t)})();
         <div><b id="factRegs">—</b><span>registrations</span></div>
       </div>
     </div>
+    <section class="objectives" aria-label="Key objectives">
+      <div class="objectives-inner">
+        <div class="eyebrow">What we're working toward</div>
+        <h2>Key Objectives</h2>
+        <div class="obj-grid">
+          <div class="obj-card">
+            <div class="obj-head"><span class="obj-bar"></span><h3>Strategic Networking & Partnership Opportunities</h3></div>
+            <svg class="obj-icon" viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="10" r="4"/><circle cx="10" cy="32" r="4"/><circle cx="38" cy="32" r="4"/><path d="M24 14v6M21.5 22l-8.5 7M26.5 22l8.5 7"/></svg>
+            <p>Connect directly with government institutions, enterprises, industry associations, training providers, development partners, and other key stakeholders.</p>
+          </div>
+          <div class="obj-card">
+            <div class="obj-head"><span class="obj-bar"></span><h3>Access to Industry & Skills Intelligence</h3></div>
+            <svg class="obj-icon" viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="26" width="6" height="12"/><rect x="17" y="18" width="6" height="20"/><rect x="27" y="22" width="6" height="16"/><circle cx="36" cy="13" r="6"/><path d="M40.3 17.3L44 21"/></svg>
+            <p>Gain practical insights into sector skills gaps, workforce needs, productivity constraints, emerging occupations, and future skills requirements.</p>
+          </div>
+          <div class="obj-card">
+            <div class="obj-head"><span class="obj-bar"></span><h3>Explore Co-Financing & Investment Opportunities</h3></div>
+            <svg class="obj-icon" viewBox="0 0 48 48" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="24" cy="12" rx="13" ry="5"/><path d="M11 12v9c0 2.76 5.82 5 13 5s13-2.24 13-5v-9"/><path d="M11 21v9c0 2.76 5.82 5 13 5s13-2.24 13-5v-9"/></svg>
+            <p>Identify opportunities for employer investment, SDF support, co-financing, and collaborative skills-development initiatives.</p>
+          </div>
+        </div>
+      </div>
+    </section>
     <div class="ribbon" id="ribbon" aria-label="Events by month"></div>
     <div id="dbNotice"></div>
     <div class="bar-row">
@@ -312,11 +373,6 @@ document.documentElement.setAttribute("data-theme",t)})();
     </div>
     <div class="tablewrap"><table id="regTable"></table></div>
   </section>
-
-  <footer>
-    <span>Skills Development Fund · Engagement Unit · Annual Events 2027</span>
-    <span>Dates and venues marked “to be confirmed” will be updated here.</span>
-  </footer>
 </main>
 
 <div class="scrim" id="drawer" hidden>
@@ -334,17 +390,17 @@ const AUDIENCE=["Government","SDF members & partners","Prospective members","Fed
 const ORG_TYPES=["Government ministry or agency","SDF member / partner organization","Prospective member","Federation or industry association","Large firm or enterprise","SME owner or management","Training provider / TVET institution","Development partner","Media","Other"];
 
 const EVENTS=[
- {id:"e01",img:"assets/img/i-lead.jpg",m:0,format:"flagship",short:"i-Lead launch",title:"i-Lead: Leading Skills, Leading the Future",sub:"Official launch and MoU signing",focus:"i-Lead programme launch",blurb:"The year opens with the official launch of the i-Lead programme and the signing of memoranda of understanding with SDF partners."},
+ {id:"e01",img:"assets/img/TBC.jpg",m:0,format:"flagship",short:"i-Lead launch",title:"i-Lead: Leading Skills, Leading the Future",sub:"Official launch and MoU signing",focus:"i-Lead programme launch",blurb:"The year opens with the official launch of the i-Lead programme and the signing of memoranda of understanding with SDF partners."},
  {id:"e02",img:"assets/img/Agro.jpg",m:1,format:"workshop",short:"Agro-industry",title:"From Farm to Factory: Skilling Agro-Industry for Value Growth",sub:"Agro-industry capacity building",focus:"Agro-industry capacity building",blurb:"Employers, associations and training providers look at the skills agro-processing firms need to add value and grow."},
  {id:"e03",img:"assets/img/Clean Energy.jpg",m:2,format:"workshop",short:"Green energy",title:"Powering Tomorrow: Skills for a Green Energy Transition",sub:"Green energy capacity building",focus:"Green energy capacity building",blurb:"A working session on the technical skills Cambodia's energy transition will demand, and how SDF co-funding can help build them."},
- {id:"e05",img:"assets/img/Digital.jpg", m:4,format:"workshop",short:"Digital",title:"Digital Skills Next: Talent for a Connected Economy",sub:"Digital & electronics capacity building",focus:"Digital & electronic capacity building",blurb:"Digital and electronics employers share the roles they struggle to fill, and providers show how training is keeping up."},
- {id:"e06",img:"assets/img/Manuafacturing.jpg",m:5,format:"workshop",short:"Manufacturing",title:"Smart Factory Skills: Productivity Through People",sub:"Manufacturing capacity building",focus:"Manufacturing capacity building",blurb:"How factories raise productivity through workforce skills, from line supervisors to maintenance technicians."},
- {id:"e07",img:"assets/img/Bridging Industry.jpg",m:6,format:"forum",short:"Industry–training",title:"Bridging Industry and Training: What Employers Need, What Providers Deliver",sub:"Mid-year review & industry–training linkage forum",focus:"Mid-year review & industry–training linkage forum",blurb:"A mid-year review and open forum that puts employer demand and training supply side by side."},
- {id:"e08",img:"assets/img/img1.png",m:7,format:"workshop",short:"Tourism",title:"Hospitality Ready: Service Excellence for Cambodia's Visitor Economy",sub:"Tourism capacity building",focus:"Tourism capacity building",blurb:"Hotels, tour operators and hospitality schools on the service skills behind a stronger visitor economy."},
- {id:"e09",img:"assets/img/img3.jpg",m:8,format:"workshop",short:"Automotive",title:"Driving Skills Forward: From Workshop to EV Readiness",sub:"Automotive capacity building",focus:"Automotive capacity building",blurb:"From today's service workshop to electric vehicles: the skills automotive businesses and technicians will need next."},
- {id:"e10",img:"assets/img/img1.png",m:9,format:"expo",short:"Skills for All",title:"Skills for All: Youth, Women and Emerging Workers in Focus",sub:"Inclusive skills & youth employment expo",focus:"Inclusive skills & youth employment expo",blurb:"An expo on inclusive skills development, connecting young people, women and new entrants to training and jobs."},
- {id:"e11",img:"assets/img/img3.jpg",m:10,format:"flagship",short:"Awards",title:"Celebrating Excellence in Skills: SDF Employer & Training Provider Awards 2027",sub:"Employer & training provider award ceremony",focus:"Employer & training providers award ceremony",blurb:"SDF recognizes the employers and training providers whose partnerships delivered the strongest results this year."},
- {id:"e12",img:"assets/img/img1.png",m:11,format:"flagship",short:"Skills Summit",title:"Skills Summit 2027",sub:"Results, impact stories and the 2028 outlook",focus:"SDF annual event",blurb:"The closing summit: the year's results, impact stories from enterprises and trainees, and SDF's outlook for 2028."}
+ {id:"e05",img:"assets/img/construction.jpg", m:4,format:"workshop",short:"Digital",title:"Digital Skills Next: Talent for a Connected Economy",sub:"Digital & electronics capacity building",focus:"Digital & electronic capacity building",blurb:"Digital and electronics employers share the roles they struggle to fill, and providers show how training is keeping up."},
+ {id:"e06",img:"assets/img/Digital.jpg",m:5,format:"workshop",short:"Manufacturing",title:"Smart Factory Skills: Productivity Through People",sub:"Manufacturing capacity building",focus:"Manufacturing capacity building",blurb:"How factories raise productivity through workforce skills, from line supervisors to maintenance technicians."},
+ {id:"e07",img:"assets/img/Tourism (2).jpg",m:6,format:"forum",short:"Industry–training",title:"Bridging Industry and Training: What Employers Need, What Providers Deliver",sub:"Mid-year review & industry–training linkage forum",focus:"Mid-year review & industry–training linkage forum",blurb:"A mid-year review and open forum that puts employer demand and training supply side by side."},
+ {id:"e08",img:"assets/img/Employer Award.jpg",m:7,format:"workshop",short:"Tourism",title:"Hospitality Ready: Service Excellence for Cambodia's Visitor Economy",sub:"Tourism capacity building",focus:"Tourism capacity building",blurb:"Hotels, tour operators and hospitality schools on the service skills behind a stronger visitor economy."},
+ {id:"e09",img:"assets/img/Skills Forum.jpg",m:8,format:"workshop",short:"Automotive",title:"Driving Skills Forward: From Workshop to EV Readiness",sub:"Automotive capacity building",focus:"Automotive capacity building",blurb:"From today's service workshop to electric vehicles: the skills automotive businesses and technicians will need next."},
+ {id:"e10",img:"assets/img/TBC.jpg",m:9,format:"expo",short:"Skills for All",title:"Skills for All: Youth, Women and Emerging Workers in Focus",sub:"Inclusive skills & youth employment expo",focus:"Inclusive skills & youth employment expo",blurb:"An expo on inclusive skills development, connecting young people, women and new entrants to training and jobs."},
+ {id:"e11",img:"assets/img/TBC.jpg",m:10,format:"flagship",short:"Awards",title:"Celebrating Excellence in Skills: SDF Employer & Training Provider Awards 2027",sub:"Employer & training provider award ceremony",focus:"Employer & training providers award ceremony",blurb:"SDF recognizes the employers and training providers whose partnerships delivered the strongest results this year."},
+ {id:"e12",img:"assets/img/TBC.jpg",m:11,format:"flagship",short:"Skills Summit",title:"Skills Summit 2027",sub:"Results, impact stories and the 2028 outlook",focus:"SDF annual event",blurb:"The closing summit: the year's results, impact stories from enterprises and trainees, and SDF's outlook for 2028."}
 ];
 const byId=Object.fromEntries(EVENTS.map(e=>[e.id,e]));
 
@@ -415,7 +471,7 @@ function renderEvents(){
   $("#chips").innerHTML=[["all","All events"],...Object.entries(FORMATS)].map(([k,l])=>`<button class="chip" data-filter="${k}" aria-pressed="${S.filter===k}">${l} <span class="mono" style="opacity:.6">${counts[k]||0}</span></button>`).join("");
   const list=EVENTS.filter(e=>S.filter==="all"||e.format===S.filter);
   $("#shownCount").textContent=`Showing ${list.length} of 12`;
-  $("#dbNotice").innerHTML=S.dbState==="off"?`<div class="notice"><div><b>Registration isn't available in this view.</b> Open this page from its claude.ai link while signed in to register. You can still browse the programme.</div></div>`:S.canWrite===false?`<div class="notice"><div><b>You can browse, but not register, with your current access.</b> Ask the SDF Engagement Unit to give you “Can interact” access to this page.</div></div>`:"";
+  $("#dbNotice").innerHTML=S.canWrite===false?`<div class="notice"><div><b>You can browse, but not register, with your current access.</b> Ask the SDF Engagement Unit to give you “Can interact” access to this page.</div></div>`:"";
   $("#grid").innerHTML=list.map(e=>{
     const st=status(e),c=cfg(e.id),n=S.seats[e.id]||0,mine=isMine(e.id);
     const seatTxt=S.dbState!=="ready"?"":c.capacity?`${n} of ${c.capacity} seats taken<div class="meter"><i style="width:${Math.min(100,n/c.capacity*100)}%"></i></div>`:`${n} registered`;
