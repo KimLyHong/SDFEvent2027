@@ -94,9 +94,7 @@ section.hero{position:relative;isolation:isolate;overflow:hidden;margin-inline:c
 .obj-card h3{font-size:18.5px;line-height:1.3;font-weight:700;letter-spacing:-.01em;margin-top:6px}
 .obj-card p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.65}
 
-/* Calendar note */
-.cal-note{font-size:12.5px;color:var(--muted);margin:12px 2px 0}
-.cal-note b{color:var(--ink)}
+
 
 /* Generated event covers (used when an event has no artwork) */
 .gen-cover{position:relative;width:100%;height:100%;padding:16px 18px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;color:#fff;background:linear-gradient(135deg,#0A86D8 0%,#0667B8 45%,#0B3F73 100%);overflow:hidden}
@@ -369,7 +367,6 @@ a.btn{text-decoration:none}
 .gen-cover .gc-q{font:700 11.5px/1 var(--f-body)}
 .gen-cover .gc-mo{font:800 32px/1 var(--f-display);letter-spacing:-.02em}
 
-.cal-note{margin-top:20px}
 
 .past{margin:112px calc(50% - 50vw) 0;padding:96px 16px 104px;border-top:0;background:var(--surface-2)}
 .past>.past-head,.past>.past-grid,.past>.past-carousel{max-width:1200px;margin-inline:auto}
@@ -477,8 +474,8 @@ document.documentElement.setAttribute("data-theme",t)})();
       <div class="hero-inner">
         <div class="hero-copy">
           <div class="eyebrow">SDF Annual Events 2027</div>
-          <h1 id="heroTitle">Explore SDF news, events &amp; opportunities</h1>
-          <p class="lead">Stakeholder forums, sector workshops and ceremonies for government, industry, training providers and development partners. Pick the events that matter to your organization and register once.</p>
+          <h1 id="heroTitle">Explore SDF news, Events &amp; Opportunities</h1>
+          <p class="lead">Strengthen strategic partnerships, exchange industry insights, and drive skills development to build a competitive, future-ready workforce for Cambodia.</p>
           <div class="hero-cta">
             <a class="btn lg light" href="#events-2027">View 2027 events</a>
             <button class="btn lg outline-light" type="button" data-open-register>Register for events</button>
@@ -498,7 +495,7 @@ document.documentElement.setAttribute("data-theme",t)})();
         </div>
         <div class="fact">
           <span class="fact-icon" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20.5a6.5 6.5 0 0 1 13 0"/><path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.5a6.5 6.5 0 0 1 3 6"/></svg></span>
-          <div><b id="factRegs">—</b><span>Registrations</span></div>
+          <div><b>100+</b><span>Registrations</span></div>
         </div>
       </div>
     </div>
@@ -538,12 +535,10 @@ document.documentElement.setAttribute("data-theme",t)})();
         <div class="eyebrow">2027 calendar</div>
         <h2>Upcoming SDF events</h2>
       </div>
-      <p>Six SDF-hosted events across the year. Register once and choose the events that fit your organization.</p>
     </div>
     <div id="dbNotice"></div>
     <div class="grid" id="grid"></div>
 
-    <p class="cal-note"><b>Note:</b> Themes marked TBC will be announced once confirmed. The August theme is set at the mid-year review.</p>
 
     <!-- PAST EVENTS 2026 -->
     <section class="past" id="past-2026" aria-labelledby="pastTitle">
@@ -552,10 +547,26 @@ document.documentElement.setAttribute("data-theme",t)})();
           <div class="eyebrow">2026 in review</div>
           <h2 id="pastTitle">Past events</h2>
         </div>
-        <p>What SDF and its partners worked through in 2026, and what came out of it.</p>
       </div>
       <div class="past-carousel" role="region" aria-roledescription="carousel" aria-label="Past events 2026">
       <div class="past-grid">
+        <article class="pcard">
+          <div class="pc-cover">
+            <img src="assets/img/past/2026-12-cambodia-outlook-conference.jpg" alt="Prime Minister Hun Manet standing with officials on stage at the Cambodia Outlook Conference 2026" loading="lazy" width="1332" height="886" style="object-position:80% center">
+            <span class="pc-date"><b>16</b>Dec 2026</span>
+          </div>
+          <div class="pc-body">
+            <div class="eyebrow">Cambodia Outlook Conference 2026</div>
+            <h3>SDF co-hosted the national outlook on private sector transformation</h3>
+            <div class="pc-stat"><b data-count="500" data-prefix="~">~500</b><span>participants from government institutions, the private sector and development partners</span></div>
+            <dl class="pc-dl">
+              <dt>Theme</dt><dd>“Middle-Income Cambodia: Managing Shocks, Building Resilience, and Promoting Private Sector Transformation”</dd>
+              <dt>What happened</dt><dd>SDF partnered with the <strong>Cambodia Development Resource Institute (CDRI)</strong>, the Australian Government and the Ministry of Post and Telecommunications (MPTC) to organize the conference, presided over by Samdech Moha Borvor Thipadei Hun Manet, Prime Minister of the Kingdom of Cambodia.</dd>
+            </dl>
+            <div class="pc-foot"><span class="tag">Phnom Penh</span><span class="tag">With CDRI</span></div>
+          </div>
+        </article>
+
         <article class="pcard">
           <div class="pc-cover">
             <img src="assets/img/past/2026-12-co-financing-feedback.jpg" alt="Officials from SDF and the Ministry of Economy and Finance on stage at the experience-sharing and feedback workshop" loading="lazy" width="1329" height="882">
@@ -570,6 +581,74 @@ document.documentElement.setAttribute("data-theme",t)})();
               <dt>Outcome</dt><dd>Reaffirmed the <strong>“Co-Design, Co-Invest, and Co-Own”</strong> principle to support Cambodia’s transition towards a skills- and technology-driven economy.</dd>
             </dl>
             <div class="pc-foot"><span class="tag">Phnom Penh</span></div>
+          </div>
+        </article>
+
+        <article class="pcard">
+          <div class="pc-cover">
+            <img src="assets/img/past/2026-11-banking-talent-summit.jpg" alt="Panelists speaking on stage at the Cambodia Banking Talent Summit 2026" loading="lazy" width="1332" height="886" style="object-position:80% center">
+            <span class="pc-date"><b>18</b>Nov 2026</span>
+          </div>
+          <div class="pc-body">
+            <div class="eyebrow">Cambodia Banking Talent Summit 2026</div>
+            <h3>SDF promoted digital and AI skills for the 2030 banking workforce</h3>
+            <div class="pc-stat"><b data-count="30" data-suffix="+">30+</b><span>representatives from banking and microfinance</span></div>
+            <dl class="pc-dl">
+              <dt>Theme</dt><dd>“Cambodia’s Banking Workforce Reset – What Talent Will Banks Need by 2030?”</dd>
+              <dt>What happened</dt><dd>SDF highlighted its <strong>role and support mechanisms</strong> for strengthening workforce skills in Cambodia’s banking sector towards 2030. The summit was organized by the Institute of Banking and Finance (IBF).</dd>
+            </dl>
+            <div class="pc-foot"><span class="tag">Phnom Penh</span><span class="tag">Organized by IBF</span></div>
+          </div>
+        </article>
+
+        <article class="pcard">
+          <div class="pc-cover">
+            <img src="assets/img/past/2026-11-upskilling-cambodia-panel.jpg" alt="Four panelists on stage at the Upskilling Cambodia 2027 panel discussion" loading="lazy" width="1332" height="886" style="object-fit:contain;background:#14100e">
+            <span class="pc-date" style="top:auto;bottom:14px"><b>14</b>Nov 2026</span>
+          </div>
+          <div class="pc-body">
+            <div class="eyebrow">Upskilling Cambodia 2027</div>
+            <h3>SDF invited businesses to share training costs through co-financing</h3>
+            <div class="pc-stat"><b data-count="150" data-suffix="+">150+</b><span>participants</span></div>
+            <dl class="pc-dl">
+              <dt>Panel</dt><dd>“From Challenges to Competitive Advantage: Leadership That Drives Growth”</dd>
+              <dt>Key message</dt><dd>Demand-driven skills training is a strategic factor in business productivity and competitiveness. SDF encouraged the private sector to collaborate through its <strong>“Co-Design, Co-Invest, and Co-Own”</strong> model.</dd>
+            </dl>
+            <div class="pc-foot"><span class="tag">Phnom Penh</span><span class="tag">Organized by EDI with WIAL</span></div>
+          </div>
+        </article>
+
+        <article class="pcard">
+          <div class="pc-cover">
+            <img src="assets/img/past/2026-10-cafe26-forum.jpg" alt="An SDF representative presenting at a CAFE26 session" loading="lazy" width="1332" height="886" style="object-position:25% center">
+            <span class="pc-date" style="top:auto;bottom:14px"><b>23</b>Oct 2026</span>
+          </div>
+          <div class="pc-body">
+            <div class="eyebrow">Cambodia Agriculture Forum &amp; Exhibition (CAFE26)</div>
+            <h3>SDF showed agricultural enterprises how it supports skills</h3>
+            <div class="pc-stat"><b data-count="100" data-suffix="+">100+</b><span>participants</span></div>
+            <dl class="pc-dl">
+              <dt>Panel</dt><dd>“Access to Finance and Support Services in Agriculture”</dd>
+              <dt>Key message</dt><dd><strong>Targeted, demand-driven workforce training</strong> helps agricultural enterprises streamline operations, reduce losses and increase productivity. SDF supports skills from financial management and food safety standards to digital technology for AgriTech.</dd>
+            </dl>
+            <div class="pc-foot"><span class="tag">Koh Pich, Phnom Penh</span><span class="tag">Organized by MAFF with FAO</span></div>
+          </div>
+        </article>
+
+        <article class="pcard">
+          <div class="pc-cover">
+            <img src="assets/img/past/2026-10-fwd-kuala-lumpur.jpg" alt="Panelists on stage at the FWD 2026 forum in Kuala Lumpur" loading="lazy" width="1332" height="886" style="object-position:80% center">
+            <span class="pc-date"><b>8</b>Oct 2026</span>
+          </div>
+          <div class="pc-body">
+            <div class="eyebrow">FWD 2026: Human Skills. AI Scale</div>
+            <h3>SDF shared Cambodia’s AI-readiness efforts in Kuala Lumpur</h3>
+            <div class="pc-stat"><b data-count="200" data-suffix="+">200+</b><span>senior leaders from governments, enterprises and academia across Asia-Pacific</span></div>
+            <dl class="pc-dl">
+              <dt>What happened</dt><dd>SDF highlighted its work to prepare Cambodia’s workforce for the AI era at the international forum co-hosted by Coursera and Udemy.</dd>
+              <dt>Key message</dt><dd>AI readiness is not about turning everyone into an AI expert, but about equipping the workforce to <strong>use AI to solve practical workplace challenges</strong> and raise productivity.</dd>
+            </dl>
+            <div class="pc-foot"><span class="tag">Kuala Lumpur</span><span class="tag">Co-hosted by Coursera and Udemy</span></div>
           </div>
         </article>
 
@@ -814,18 +893,18 @@ document.addEventListener("click",function(e){var b=e.target.closest("[data-open
 "use strict";
 const MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const MONTHS_FULL=["January","February","March","April","May","June","July","August","September","October","November","December"];
-const FORMATS={workshop:"Validation workshop",signing:"MoU signing",flagship:"Flagship",tbc:"To be confirmed"};
+const FORMATS={sectorevent:"Sector event",workshop:"Validation workshop",signing:"MoU signing",flagship:"Flagship",tbc:"To be confirmed"};
 const AUDIENCE=["Government","SDF members & partners","Prospective members","Federations & associations","Large firms & enterprises","SME owners & management"];
 const ORG_TYPES=["Government ministry or agency","SDF member / partner organization","Prospective member","Federation or industry association","Large firm or enterprise","SME owner or management","Training provider / TVET institution","Development partner","Media","Other"];
 
 /* 2027 calendar: six SDF host events. */
 const EVENTS=[
- {id:"e02",img:"assets/img/Agro.jpg",m:1,format:"workshop",sector:"Agro-industry",short:"Agro-industry",title:"Validation and Consultation Workshop",sub:"Event theme: TBC",focus:"Agro-industry",blurb:"Agro-industry employers, associations and training providers validate sector skills needs and consult with SDF. The event theme will be announced once confirmed."},
- {id:"e04",m:3,format:"workshop",sector:"Clean energy",short:"Clean energy",title:"Validation and Consultation Workshop",sub:"Event theme: TBC",focus:"Clean energy",blurb:"Clean energy employers, associations and training providers validate sector skills needs and consult with SDF. The event theme will be announced once confirmed."},
+ {id:"e02",m:1,format:"sectorevent",sector:"Electronics & Automotive",short:"Electronics & Automotive",title:"Electronics & Automotive Sector Event",sub:"Event theme: TBC",focus:"Electronics & Automotive",blurb:"An SDF event for electronics and automotive employers, associations and training providers. The event theme will be announced once confirmed."},
+ {id:"e04",m:3,format:"sectorevent",sector:"Clean energy",short:"Clean energy",title:"Clean Energy Sector Event",sub:"Event theme: TBC",focus:"Clean energy",blurb:"An SDF event for clean energy employers, associations and training providers. The event theme will be announced once confirmed."},
  {id:"e06",m:5,format:"signing",sector:"All sectors",short:"Industry–training",title:"Connecting Industry and Training for Demand-Driven Skills and a More Competitive Workforce",sub:"MoU Signing Ceremony",focus:"All sectors",blurb:"An all-sector event bringing industry and training providers together around demand-driven skills, including an MoU signing ceremony."},
- {id:"e08",m:7,format:"tbc",tbc:true,sector:"All sectors",short:"August (TBC)",title:"Event to be confirmed",sub:"Theme set at mid-year review",focus:"All sectors",blurb:"An all-sector SDF event. Its theme will be set at SDF's mid-year review; registration opens once it is confirmed."},
- {id:"e10",m:9,format:"workshop",sector:"All sectors",short:"All sectors",title:"Validation and Consultation Workshop",sub:"Event theme: TBC",focus:"All sectors",blurb:"Employers, associations and training providers across sectors validate skills needs and consult with SDF. The event theme will be announced once confirmed."},
- {id:"e12",m:11,format:"flagship",sector:"All SDF stakeholders",short:"Award & Summit",title:"Employer Award Ceremony and Skills Summit 2028",sub:"Flagship year-end event",focus:"All SDF stakeholders",blurb:"SDF's flagship year-end event for all stakeholders: recognizing employers and training providers, and setting the skills agenda for 2028."}
+ {id:"e08",m:7,format:"workshop",tbc:true,sector:"All sectors",short:"Validation workshop",title:"Validation and Consultation Workshop",sub:"Theme set at mid-year review",focus:"All sectors",blurb:"Employers, associations and training providers across sectors validate skills needs and consult with SDF. The theme will be set at SDF's mid-year review; registration opens once it is confirmed."},
+ {id:"e10",m:9,format:"sectorevent",sector:"Agro-processing & Logistics",short:"Agro-processing & Logistics",title:"Agro-processing & Logistics Sector Event",sub:"Event theme: TBC",focus:"Agro-processing & Logistics",blurb:"An SDF event for agro-processing and logistics employers, associations and training providers. The event theme will be announced once confirmed."},
+ {id:"e12",m:11,format:"flagship",sector:"All SDF stakeholders",short:"Award & Summit",title:"Employer Award Ceremony and Skills Outlook Summit 2027",sub:"Flagship year-end event",focus:"All SDF stakeholders",blurb:"SDF's flagship year-end event for all stakeholders: recognizing employers and training providers, and setting the skills agenda for 2028."}
 ];
 const byId=Object.fromEntries(EVENTS.map(e=>[e.id,e]));
 
@@ -837,8 +916,7 @@ const SPECIAL_AGENDAS={
 };
 function defaultAgenda(e){
   if(SPECIAL_AGENDAS[e.id])return SPECIAL_AGENDAS[e.id];
-  const where=e.sector==="All sectors"?"across sectors":"in "+e.sector.toLowerCase();
-  return [A("08:00","Registration and welcome coffee"),A("08:30","Opening remarks","SDF"),A("08:45",`Keynote: skills priorities ${where}`,"Industry representative (TBC)"),A("09:15","Validation: skills gaps and what employers need","Employers, associations and training providers"),A("10:15","Coffee break and networking"),A("10:30","SDF co-funding: how your organization can apply","SDF"),A("11:00","Consultation: workforce needs and next steps"),A("11:40","Q&A and wrap-up","SDF"),A("12:00","Networking lunch")];
+  return [A("","Agenda will be published once the event theme is confirmed")];
 }
 const OUTCOMES=["A clear view of employer skills needs and emerging jobs in this area","How SDF co-funding works and how to apply","Contacts for partnerships, co-financing and joint training"];
 function agendaToText(list){return list.map(a=>[a.t,a.s,a.w].filter((x,i)=>i<2||x).join(" | ")).join("\n")}
@@ -888,8 +966,6 @@ function render(){renderEvents();renderMine();if(S.canEdit)renderOrganizer();ren
 function renderHeader(){
   const n=S.myReg?Object.keys(S.myReg.events||{}).filter(id=>byId[id]).length:0;const c=$("#mineCount");c.textContent=n;c.hidden=!n;
   $("#tab-organizer").hidden=!S.canEdit;
-  const total=Object.values(S.seats).reduce((a,b)=>a+b,0);
-  $("#factRegs").textContent=S.dbState==="ready"?total:"—";
 }
 
 function renderEvents(){
@@ -1187,4 +1263,4 @@ boot();
 })();
 </script>
 
-</body></html>
+</body></html>
